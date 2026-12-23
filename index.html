@@ -1,13 +1,18 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhumika | Developer Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
 <header>
-    <h2>My Portfolio</h2>
+    <a href="#home" class="logo">Bhumika<span>.</span></a>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -17,51 +22,105 @@
     </nav>
 </header>
 
-<section id="home">
-    <h1>Hello, I'm Bhumika</h1>
-    <h3>BCA Student | Future Software Developer</h3>
-    <p>Welcome to my personal portfolio website.</p>
-    <a href="#about" class="btn">Explore More</a>
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO ✨</p>
+
+        <h1>Hello, I'm <span>Bhumika</span></h1>
+
+        <h3>BCA Student | Aspiring Software Developer</h3>
+
+        <p class="intro">
+            Exploring the world of technology, writing code
+            and turning creative ideas into digital experiences.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Work ↗</a>
+    </div>
+
+    <div class="hero-card">
+        <div class="flower">✿</div>
+        <h2>Creative Mind.</h2>
+        <h2>Logical Thinking.</h2>
+        <p>Learning • Building • Growing</p>
+    </div>
 </section>
 
 <section id="about">
+    <p class="subtitle">GET TO KNOW ME</p>
     <h2>About Me</h2>
-    <p>I am a BCA student interested in programming,
-    web development and technology. I enjoy learning
-    new skills and creating projects.</p>
+
+    <div class="about-card">
+        <p>
+            I am a BCA student passionate about programming,
+            web development and technology. I enjoy learning
+            new skills, exploring innovative ideas and creating
+            projects that help me improve my technical knowledge.
+        </p>
+    </div>
 </section>
 
 <section id="skills">
+    <p class="subtitle">WHAT I KNOW</p>
     <h2>My Skills</h2>
-    <div class="box">
-        <p>HTML & CSS</p>
-        <p>Java</p>
-        <p>Python</p>
-        <p>C Programming</p>
-        <p>MySQL</p>
-        <p>JavaScript</p>
+
+    <div class="skills-container">
+        <div class="skill-card">HTML & CSS</div>
+        <div class="skill-card">Java</div>
+        <div class="skill-card">Python</div>
+        <div class="skill-card">C Programming</div>
+        <div class="skill-card">MySQL</div>
+        <div class="skill-card">JavaScript</div>
     </div>
 </section>
 
 <section id="projects">
-    <h2>My Projects</h2>
-    <div class="box">
-        <h3>Student Expense Tracker</h3>
-        <p>A website to manage student expenses.</p>
+    <p class="subtitle">MY RECENT WORK</p>
+    <h2>Featured Projects</h2>
 
-        <h3>Flower Classification</h3>
-        <p>A machine learning project using Python.</p>
+    <div class="projects-container">
+
+        <div class="project-card">
+            <span class="project-number">01</span>
+            <h3>Student Expense Tracker</h3>
+            <p>
+                A project idea focused on helping students
+                track their expenses and manage their budgets.
+            </p>
+            <span class="tag">Web Development</span>
+        </div>
+
+        <div class="project-card">
+            <span class="project-number">02</span>
+            <h3>Flower Classification</h3>
+            <p>
+                A machine learning project using Python
+                to classify iris flowers based on their features.
+            </p>
+            <span class="tag">Machine Learning</span>
+        </div>
+
     </div>
 </section>
 
 <section id="contact">
+    <p class="subtitle">LET'S CONNECT</p>
     <h2>Contact Me</h2>
-    <p>Email: yourmail@gmail.com</p>
-    <p>Location: Athani, Karnataka</p>
+
+    <div class="contact-card">
+        <p>Have an opportunity or want to connect?</p>
+
+        <p>Email: yourmail@gmail.com</p>
+        <p>Location: Athani, Karnataka</p>
+
+        <a href="mailto:yourmail@gmail.com" class="btn">
+            Say Hello ♡
+        </a>
+    </div>
 </section>
 
 <footer>
-    <p>© 2026 Bhumika | My Portfolio</p>
+    <p>Designed with ♡ by Bhumika | © 2026</p>
 </footer>
 
 <script src="script.js"></script>
